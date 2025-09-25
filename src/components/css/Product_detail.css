@@ -1,0 +1,254 @@
+/* product-detail.css */
+.product-detail-container {
+  font-family: 'Quicksand', 'Helvetica Neue', Arial, sans-serif;
+  background: #fff;
+  padding: 40px 80px;
+  display: block;
+  min-height: 100vh;
+}
+
+.product-detail-content {
+  display: flex;
+  gap: 60px;
+  background: #fff;
+  border-radius: 0;
+  box-shadow: none;
+  max-width: 1440px;
+  width: 100%;
+  padding: 10px 0;
+}
+
+.product-images-vertical {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.thumbnail-list-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.thumbnail-list-vertical img {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+  border-radius: 0;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  background: #fafafa;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.thumbnail-list-vertical img.active,
+.thumbnail-list-vertical img:hover {
+  border: 1px solid #111;
+  box-shadow: 0 0 0 1px #1113;
+}
+
+.main-image-vertical img {
+  width: 560px;
+  height: 560px;
+  object-fit: contain;
+  border-radius: 0;
+  border: 1px solid #eee;
+  background: #fafafa;
+  box-shadow: none;
+}
+
+.product-info {
+  flex: 1;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.product-name {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: -1;
+  letter-spacing: 0.3px;
+}
+
+.brand-name {
+  color: #000000;
+  font-size: 1rem;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+  margin: 10px 0 20px;
+  letter-spacing: 1px;
+}
+
+.size-section {
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.size-options {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.size-btn {
+  min-width: 48px;
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 0;
+  font-size: 1rem;
+  transition: border 0.2s, background 0.2s, color 0.2s;
+  color: #111;
+}
+
+.size-btn.active,
+.size-btn:hover {
+  border: 1px solid #111;
+  background: #f5f5f5;
+  color: #111;
+}
+
+.purchase-section {
+  display: flex;
+  align-items: center; /* căn thẳng hàng */
+  gap: 12px;           /* khoảng cách giữa quantity và nút add-cart */
+  margin-top: 12px;
+}
+
+.purchase-section .quantity-control {
+  border: 1px solid gray;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.purchase-section .quantity-control input {
+  width: 48px;
+  height: 48px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.purchase-section .quantity-control .ant-btn {
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.purchase-section .add-cart {
+  height: 48px; /* cùng chiều cao với quantity-control */
+  min-width: 104%;
+  font-weight: 700;
+  font-size: 1.1rem;
+  background: white;
+  border: 1px solid black;
+  color: black;
+  border-radius: 5px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px; /* khoảng cách nếu có nhiều nút */
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.action-buttons .buy-now {
+  flex: 1;              /* kéo dài hết chiều ngang còn lại */
+  height: 48px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  color: #fff;
+  background: #f00;
+  border: none;
+  width: 440%;
+}
+
+.action-buttons .buy-now:hover {
+  background: #d60000;   /* đỏ đậm hơn khi hover */
+  transform: scale(1.02); /* hiệu ứng phóng to nhẹ */
+}
+
+.dropdown-btn {
+  width: 100%;           /* chiếm full container */
+  height: 48px;          /* chiều cao bằng nhau */
+  border-radius: 5px;    /* bo góc */
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: black;
+  background: white;   /* màu mặc định */
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* icon bên phải */
+  padding: 0 16px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.dropdown-btn:hover {
+  background: yellow;   /* màu hover */
+  transform: scale(1.02);
+}
+
+.product-description {
+  background: #ffffff;
+  padding: 18px 18px 12px 18px;
+  border-radius: 0;
+  font-size: 1.05rem;
+  color: #222;
+  line-height: 1.7;
+  width: 100%;
+}
+
+.product-description h3 {
+  margin-bottom: 8px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .product-detail-content {
+    flex-direction: column;
+    gap: 32px;
+    padding: 0 8px;
+  }
+  .main-image img {
+    width: 100vw;
+    max-width: 100%;
+    height: auto;
+  }
+  .product-images {
+    min-width: unset;
+    width: 100%;
+  }
+  .product-info {
+    max-width: 100%;
+  }
+}
+
